@@ -1,0 +1,17 @@
+# DAIC-WOZ data and anything derived per participant (not redistributable)
+data/
+*.wav
+*.pt
+*.npy
+*.npz
+daic_features/
+daic_woz_labels_clean.csv
+*_split_*.csv
+cv_predictions_*.csv
+steering_audio/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
